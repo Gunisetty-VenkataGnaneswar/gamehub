@@ -1,0 +1,123 @@
+/* ===============================
+   TIC TAC TOE SECTION
+================================ */
+.tictactoe {
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #020617, #48b991);
+  color: #e5e7eb;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===============================
+   TITLE
+================================ */
+.tictactoe h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: black;
+  margin-bottom: 2.5rem;
+}
+
+/* ===============================
+   BOARD
+================================ */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+
+  margin-bottom: 2rem;
+}
+
+/* ===============================
+   SQUARE
+================================ */
+.square {
+  width: 90px;
+  height: 90px;
+
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 14px;
+
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #e5e7eb;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.square:hover {
+  background: rgba(56, 189, 248, 0.15);
+  border-color: #38bdf8;
+  transform: translateY(-3px);
+}
+
+.square:disabled {
+  cursor: not-allowed;
+}
+
+/* X and O colors */
+.square:not(:empty) {
+  cursor: not-allowed;
+}
+
+.square:not(:empty):contains("X") {
+  color: #38bdf8;
+}
+
+.square:not(:empty):contains("O") {
+  color: #f472b6;
+}
+
+/* ===============================
+   STATUS TEXT
+================================ */
+.status {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-bottom: 1.8rem;
+  color: #cbd5f5;
+}
+
+/* ===============================
+   RESTART BUTTON
+================================ */
+.restart-btn {
+  padding: 0.55rem 1.6rem;
+  border-radius: 999px;
+  border: none;
+
+  background: linear-gradient(135deg, #38bdf8, #22d3ee);
+  color: #020617;
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.restart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.45);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 640px) {
+  .tictactoe h2 {
+    font-size: 2rem;
+  }
+
+  .square {
+    width: 70px;
+    height: 70px;
+    font-size: 1.8rem;
+  }
+}

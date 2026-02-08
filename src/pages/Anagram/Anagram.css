@@ -1,0 +1,143 @@
+/* ===============================
+   ANAGRAM GAME
+================================ */
+
+.anagram {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #d56e19);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #f8fafc;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.anagram h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ===============================
+   CARD
+================================ */
+
+.anagram-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   SCRAMBLED WORD
+================================ */
+
+.scrambled {
+  font-size: 2.4rem;
+  letter-spacing: 4px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* ===============================
+   INPUT
+================================ */
+
+.answer-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  outline: none;
+  background: #020617;
+  color: #f8fafc;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.answer-input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.3);
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.check-btn,
+.restart-btn {
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Check button */
+.check-btn {
+  background: #22c55e;
+  color: #022c22;
+}
+
+.check-btn:hover {
+  background: #16a34a;
+}
+
+/* Restart button */
+.restart-btn {
+  background: #0ea5e9;
+  color: #020617;
+}
+
+.restart-btn:hover {
+  background: #0284c7;
+}
+
+/* ===============================
+   MESSAGE
+================================ */
+
+.message {
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 480px) {
+  .scrambled {
+    font-size: 2rem;
+    letter-spacing: 3px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

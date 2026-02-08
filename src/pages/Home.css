@@ -1,0 +1,177 @@
+/* ===============================
+   HOME LAYOUT
+================================ */
+.home {
+  min-height: 100vh;
+  padding: 3rem 5rem;
+  background: linear-gradient(135deg, #020617, hsl(186, 28%, 35%));
+  color: #e5e7eb;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3.5rem;
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+.home-hero {
+  max-width: 1400px;
+  margin: 0 auto;
+text-align: center;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
+}
+
+/* Heading */
+.home-hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #38bdf8;
+  line-height: 1.2;
+}
+
+/* Description – clearly under heading */
+.home-hero p {
+  max-width: 600px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #cbd5f5;
+}
+
+/* ===============================
+   CTA BUTTON (REFINED)
+================================ */
+.hero-btn {
+  justify-self: center;          /* 🔑 stops full-width stretching */
+  width: fit-content;           /* ensures content-sized button */
+  margin-top: 0.4rem;
+
+  padding: 0.4rem 1.1rem;       /* medium size */
+  border-radius: 999px;
+
+  background: linear-gradient(135deg, #cb38f8, #d7d677);
+  color: #020617;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.35);
+}
+
+
+/* ===============================
+   GAMES SECTION
+================================ */
+.games-section {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.games-section h2 {
+  justify-self: center;  
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 2.2rem;
+  color: #f8fafc;
+}
+
+/* ===============================
+   GAMES GRID
+================================ */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+/* ===============================
+   GAME CARD
+================================ */
+.game-card {
+  padding: 2rem;
+  border-radius: 18px;
+
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45);
+}
+
+/* ===============================
+   CARD CONTENT
+================================ */
+.game-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+.game-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #cbd5f5;
+  margin-bottom: 1.4rem;
+}
+
+/* ===============================
+   PLAY LINK
+================================ */
+.game-card a {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #22d3ee;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.game-card a:hover {
+  color: #38bdf8;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1100px) {
+  .home {
+    padding: 3rem;
+  }
+
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .home {
+    padding: 2rem 1.5rem;
+  }
+
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-btn {
+    align-self: center;
+  }
+}
+
+
+
